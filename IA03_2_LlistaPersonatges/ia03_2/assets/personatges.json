@@ -1,0 +1,108 @@
+{
+  "items": [
+    {
+      "id": "#001",
+      "nom": "Bulbasaur",
+      "tipus": "Planta",
+      "nivell": "Bàsic",
+      "descripcio": "Porta una llavor a l'esquena des que neix. La llavor creix a mesura que ell també es fa gran.",
+      "imatge": "assets/images/bulbasaur.png"
+    },
+    {
+      "id": "#004",
+      "nom": "Charmander",
+      "tipus": "Foc",
+      "nivell": "Bàsic",
+      "descripcio": "La flama de la cua indica com està. Si s'apaga, vol dir que està molt dèbil.",
+      "imatge": "assets/images/charmander.png"
+    },
+    {
+      "id": "#006",
+      "nom": "Charizard",
+      "tipus": "Foc",
+      "nivell": "Fase 2",
+      "descripcio": "Vola molt alt buscant rivals forts. La seva flama és tan calenta que pot fondre roques.",
+      "imatge": "assets/images/charizard.png"
+    },
+    {
+      "id": "#007",
+      "nom": "Squirtle",
+      "tipus": "Aigua",
+      "nivell": "Bàsic",
+      "descripcio": "Es protegeix amb la closca i ataca tirant aigua per la boca amb molta pressió.",
+      "imatge": "assets/images/squirtle.png"
+    },
+    {
+      "id": "#008",
+      "nom": "Wartortle",
+      "tipus": "Aigua",
+      "nivell": "Fase 1",
+      "descripcio": "L'evolució de Squirtle. Fa servir les orelles i la cua peluda per mantenir l'equilibri quan neda.",
+      "imatge": "assets/images/wartortle.png"
+    },
+    {
+      "id": "#025",
+      "nom": "Pikachu",
+      "tipus": "Elèctric",
+      "nivell": "Bàsic",
+      "descripcio": "Guarda electricitat a les galtes i la descarrega quan se sent en perill.",
+      "imatge": "assets/images/pikachu.png"
+    },
+    {
+      "id": "#094",
+      "nom": "Gengar",
+      "tipus": "Fantasma",
+      "nivell": "Fase 2",
+      "descripcio": "Li agrada amagar-se a les ombres i espantar la gent. Quan és a prop, fa més fred.",
+      "imatge": "assets/images/gengar.png"
+    },
+    {
+      "id": "#130",
+      "nom": "Gyarados",
+      "tipus": "Aigua",
+      "nivell": "Fase 1",
+      "descripcio": "Evoluciona del Magikarp, que és un dels Pokémon més dèbils, però ell és molt agressiu.",
+      "imatge": "assets/images/gyarados.png"
+    },
+    {
+      "id": "#133",
+      "nom": "Eevee",
+      "tipus": "Normal",
+      "nivell": "Bàsic",
+      "descripcio": "Pot evolucionar de moltes maneres diferents segons l'entorn on visqui.",
+      "imatge": "assets/images/eevee.png"
+    },
+    {
+      "id": "#143",
+      "nom": "Snorlax",
+      "tipus": "Normal",
+      "nivell": "Bàsic",
+      "descripcio": "Es passa el dia menjant i dormint. Quan s'adorm al mig del camí, no deixa passar ningú.",
+      "imatge": "assets/images/snorlax.png"
+    },
+    {
+      "id": "#149",
+      "nom": "Dragonite",
+      "tipus": "Drac",
+      "nivell": "Fase 2",
+      "descripcio": "Tot i ser molt gran, pot donar la volta al món volant en poques hores. És molt amable.",
+      "imatge": "assets/images/dragonite.png"
+    },
+    {
+      "id": "#150",
+      "nom": "Mewtwo",
+      "tipus": "Psíquic",
+      "nivell": "Llegendari",
+      "descripcio": "Va ser creat en un laboratori a partir de l'ADN de Mew. És un dels Pokémon més forts.",
+      "imatge": "assets/images/mewtwo.png"
+    },
+    {
+      "id": "#448",
+      "nom": "Lucario",
+      "tipus": "Lluita",
+      "nivell": "Fase 1",
+      "descripcio": "Pot sentir l'aura de les persones i dels Pokémon i saber què pensen.",
+      "imatge": "assets/images/lucario.png"
+    }
+  ]
+}
